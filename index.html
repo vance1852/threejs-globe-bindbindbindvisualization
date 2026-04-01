@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D 地球数据可视化</title>
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <div id="app">
+    <div class="control-panel">
+      <h2>控制面板</h2>
+      <div class="control-group">
+        <label>柱体高度映射：</label>
+        <select id="dimension-select">
+          <option value="gdp">GDP</option>
+          <option value="population">人口</option>
+          <option value="area">面积</option>
+        </select>
+      </div>
+      <div class="legend">
+        <h3>颜色图例 (人口密度)</h3>
+        <div class="color-gradient"></div>
+        <div class="color-labels">
+          <span>低</span>
+          <span>高</span>
+        </div>
+      </div>
+    </div>
+    <div id="globe-container"></div>
+    <div id="tooltip" class="tooltip"></div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

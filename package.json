@@ -1,0 +1,18 @@
+{
+  "name": "threejs-globe-visualization",
+  "version": "1.0.0",
+  "description": "Interactive 3D globe data visualization with Three.js and D3.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.160.0",
+    "d3": "^7.8.5"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
